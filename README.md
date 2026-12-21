@@ -1,2 +1,9 @@
-# Standby-Releases
-Standby downloads (signed builds). Source is private.
+# Standby downloads
+
+Signed builds of **Standby**, a cue player for Windows by RewindAV / Jip Postma: audio (ASIO and Windows), video, MIDI, SysEx, OSC, LTC and MTC from one cue list. The source code is private; this repository only holds the releases.
+
+Download the exe under [Releases](https://github.com/RewindAV/Standby-Releases/releases/latest) and start it; there is no installer. Windows 10 or 11, 64-bit.
+
+Remote control: [API.md](API.md).
+
+Contains FFmpeg (LGPL 2.1 or later, decoders only) as a separate library. ASIO is a trademark of Steinberg Media Technologies GmbH.
