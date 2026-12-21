@@ -1,4 +1,4 @@
-# Standby remote control
+# Go remote control
 
 The same commands over OSC (UDP, port 53000) and HTTP (GET, port 53100). Ports are in Settings, Control.
 
