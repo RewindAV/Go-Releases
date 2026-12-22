@@ -1,6 +1,6 @@
 # Go downloads
 
-Signed builds of **Go** (formerly Standby), a cue player for Windows by RewindAV / Jip Postma: audio (ASIO and Windows), video, MIDI, SysEx, OSC, LTC and MTC from one cue list. The source code is private; this repository only holds the releases.
+Signed builds of **Go** (formerly Standby), a cue player for Windows by RewindAV / Jip Postma: audio (ASIO and Windows, several devices), video with zones and mapping, capture inputs, playlists, MIDI, SysEx, OSC, UDP, TCP, Modbus, HTTP, DMX, LTC and MTC from one cue list. The source code is private; this repository only holds the releases.
 
 Download the exe under [Releases](https://github.com/RewindAV/Go-Releases/releases/latest) and start it; there is no installer. Windows 10 or 11, 64-bit.
 
