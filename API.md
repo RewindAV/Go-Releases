@@ -15,6 +15,8 @@ Control page for a phone, tablet or other computer: `http://<ip>:53100/`.
 | `/cue/<number>/stop` | Stop a cue |
 | `/cue/<number>/standby` | Put a cue on standby |
 
+A cue can also have an address of its own (cue, Triggers, OSC): `/doors` over OSC and `http://<ip>:53100/api/doors` over HTTP start it. Triggers only start cues that are armed.
+
 OSC: an argument of 0 or false is ignored, so a button that also sends its release fires once.
 HTTP: `http://<ip>:53100/go`. `http://<ip>:53100/api/status` gives standby and running cues as JSON, `http://<ip>:53100/api/status?all` the cue list as well.
 
