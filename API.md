@@ -12,7 +12,7 @@ Go listens to OSC, plain text over UDP or TCP, and HTTP. All of them know the sa
 
 ## Commands
 
-5 stands for the number of a cue.
+5 stands for the number of a cue. Every number is there once; a cue in group 5 is called 5.1, 5.2 and so on, so `/cue/5.1/start` starts the first one. Such a number changes when the cue moves to another group.
 
 | OSC, HTTP | UDP, TCP | Does |
 |---|---|---|
@@ -58,7 +58,7 @@ A cue can also have an OSC address of its own (cue, Triggers): `/doors` over OSC
 `http://<ip>:53100/` on a phone, tablet or computer:
 
 - **Cues**: the list; touch a cue to put it on standby.
-- **Groups**: only the groups, each with start, pause, stop and a bar to drag to another position.
+- **Groups**: only the groups, without what is in them, each with start, pause, stop and a bar to drag to another position.
 - **Pages of your own** with buttons for cues and transport. Edit: touch a button to change it, drag it to move it. The pages are saved in the show.
 - **Settings** of the app.
 
@@ -71,6 +71,8 @@ HTTPS uses a certificate that is made on the machine itself, so a browser warns 
 Settings, Network. A device can have a template with the word TEXT in it. For grandMA3 `/cmd "TEXT"`: a cue with `Go+ Sequence 1` then sends `/cmd "Go+ Sequence 1"`. A line that starts with / is sent as it is. Templates work for OSC, UDP and TCP.
 
 With Ping on, Go asks the device every few seconds whether it is there; after three times without an answer it shows red. A Windows computer only answers when its firewall allows it.
+
+Moving forward through a group sends the network, MIDI and DMX cues that are passed over after all, in the order of the timeline. "Send when skipped" switches this off per network device and per MIDI output.
 
 ## Others
 
