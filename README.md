@@ -4,7 +4,7 @@ Signed builds of **Go** (formerly Standby), a cue player for Windows by RewindAV
 
 Download the exe under [Releases](https://github.com/RewindAV/Go-Releases/releases/latest) and start it; there is no installer. Windows 10 or 11, 64-bit.
 
-Remote control: [API.md](API.md).
+Remote control: [API.md](API.md). Settings on desks, mixers and switchers: [DESKS.md](DESKS.md).
 
 DeckLink and UltraStudio outputs need Blackmagic Desktop Video 12 or later.
 
